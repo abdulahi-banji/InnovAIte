@@ -142,7 +142,6 @@ The JSON store is suitable only for local, single-process development. Vercel Fu
 - [API contract](docs/API.md)
 - [Responsible AI standard](docs/RESPONSIBLE_AI.md)
 - [Prototype security model](docs/SECURITY_MODEL.md)
-- [Plain-language code logic](logic.md)
 - [Demo runbook](docs/DEMO.md)
 - [Hackathon presentation](PRESENTATION.md)
 - [Visual asset provenance](docs/ASSETS.md)
