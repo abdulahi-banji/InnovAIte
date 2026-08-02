@@ -20,7 +20,7 @@
     "record:demo": "node scripts/record-demo.mjs"
   },
   "dependencies": {
-    "@vitejs/plugin-react": "^6.0.4",
+    "@vitejs/plugin-react": "^6.0.5",
     "express": "^5.2.1",
     "lucide-react": "^1.27.0",
     "multer": "^2.2.0",
