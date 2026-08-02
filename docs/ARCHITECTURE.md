@@ -50,7 +50,7 @@ Before selling or deploying with students:
 2. Add immutable content versions, educator approval, reporting, and rollback.
 3. Add constrained AI coaching that cannot modify correctness.
 4. Add malware scanning, parser sandboxing, deletion controls, and retention jobs.
-5. Add observability, rate limiting, backups, integration tests, accessibility automation, and end-to-end tests.
+5. Add observability, rate limiting, backups, accessibility automation, and browser end-to-end tests.
 6. Complete COPPA, FERPA, threat-model, and age-appropriate design reviews.
 
 ## Data boundary
