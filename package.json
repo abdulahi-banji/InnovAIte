@@ -3,6 +3,9 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=20.19 <21 || >=22.12"
+  },
   "scripts": {
     "dev": "concurrently -k -n API,WEB -c magenta,cyan \"npm:dev:server\" \"npm:dev:web\"",
     "dev:web": "vite",
@@ -10,6 +13,7 @@
     "start": "tsx server/index.ts",
     "build": "tsc -b && vite build",
     "build:server": "tsc -p tsconfig.server.json",
+    "check": "npm run lint && npm run test && npm run build:server && npm run build",
     "lint": "eslint .",
     "test": "vitest run",
     "preview": "vite preview",

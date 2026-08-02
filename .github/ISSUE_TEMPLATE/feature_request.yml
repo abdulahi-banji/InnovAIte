@@ -1,0 +1,33 @@
+name: Feature request
+description: Propose a focused product improvement.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Learner need
+      description: What learner or educator problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the smallest useful version of the change.
+    validations:
+      required: true
+  - type: textarea
+    id: success
+    attributes:
+      label: Success measure
+      description: How would we know this improves learning rather than engagement alone?
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Accessibility, AI, and privacy risks
+      description: Note any likely risks or write "None identified."
+    validations:
+      required: true
