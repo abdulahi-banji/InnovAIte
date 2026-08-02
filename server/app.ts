@@ -33,6 +33,16 @@ const profileSchema = z.object({
 })
 
 app.disable('x-powered-by')
+app.use((_request, response, next) => {
+  response.set({
+    'Cross-Origin-Resource-Policy': 'same-origin',
+    'Permissions-Policy': 'camera=(), geolocation=(), microphone=()',
+    'Referrer-Policy': 'no-referrer',
+    'X-Content-Type-Options': 'nosniff',
+    'X-Frame-Options': 'DENY',
+  })
+  next()
+})
 app.use(express.json({ limit: '100kb' }))
 
 const materialUpload = multer({
