@@ -2,7 +2,9 @@
 
 [![CI](https://github.com/abdulahi-banji/InnovAIte/actions/workflows/ci.yml/badge.svg)](https://github.com/abdulahi-banji/InnovAIte/actions/workflows/ci.yml)
 
-**Second-place hackathon project** built by a four-person team.
+** Deployed (https://innov-a-ite.vercel.app/) ** 
+
+**Second-place hackathon project** 
 
 Hero Academy is a full-stack, game-based learning prototype that helps K–12 students protect productive struggle in an AI-rich world. Students think, attempt, reflect, and apply what they learn while growing a virtual Brain City. AI is framed as a coach—not the authority that supplies answers.
 
